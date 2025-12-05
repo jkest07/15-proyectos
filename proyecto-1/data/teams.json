@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "name": "Equipo Desarrollo",
+    "description": "Equipo backend",
+    "createdBy": "1",
+    "members": ["1", "2"],
+    "createdAt": "2024-01-15T10:30:00Z"
+  }
+]

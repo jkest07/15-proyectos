@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "Juan Pérez",
+    "email": "juan@email.com",
+    "password": "hashed_password_123",
+    "createdAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "2",
+    "name": "María García",
+    "email": "maria@email.com",
+    "password": "hashed_password_456",
+    "createdAt": "2024-01-16T08:20:00Z"
+  }
+]

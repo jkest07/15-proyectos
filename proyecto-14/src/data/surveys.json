@@ -1,0 +1,39 @@
+[
+  {
+    "id": "1",
+    "title": "Encuesta de Satisfacción del Cliente",
+    "description": "Queremos conocer tu opinión sobre nuestros servicios",
+    "isActive": true,
+    "isAnonymous": false,
+    "startDate": "2024-01-01",
+    "endDate": "2024-12-31",
+    "creator": "admin@empresa.com",
+    "questions": [
+      {
+        "id": "1",
+        "text": "¿Cómo calificaría nuestro servicio?",
+        "type": "scale",
+        "options": ["1", "2", "3", "4", "5"],
+        "isRequired": true,
+        "order": 1
+      },
+      {
+        "id": "2",
+        "text": "¿Qué aspectos podemos mejorar?",
+        "type": "text",
+        "isRequired": false,
+        "order": 2
+      },
+      {
+        "id": "3",
+        "text": "¿Recomendaría nuestros servicios?",
+        "type": "multiple_choice",
+        "options": ["Sí, definitivamente", "Tal vez", "No"],
+        "isRequired": true,
+        "order": 3
+      }
+    ],
+    "responseCount": 45,
+    "createdAt": "2024-01-01T10:00:00Z"
+  }
+]

@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": "1",
+    "title": "Ayuda a niños necesitados",
+    "description": "Recaudación para comprar útiles escolares para 100 niños de escasos recursos",
+    "targetAmount": 10000000,
+    "currentAmount": 3500000,
+    "currency": "COP",
+    "startDate": "2024-01-01",
+    "endDate": "2024-12-31",
+    "status": "active",
+    "organizer": "Fundación Esperanza",
+    "organizerEmail": "info@esperanza.org",
+    "category": "Educación",
+    "beneficiaries": 100,
+    "location": "Bogotá, Colombia",
+    "images": ["campaign1.jpg"],
+    "updates": [
+      {
+        "id": "1",
+        "date": "2024-01-15",
+        "message": "¡Gracias por su apoyo! Ya compramos 30 kits escolares."
+      }
+    ]
+  }
+]

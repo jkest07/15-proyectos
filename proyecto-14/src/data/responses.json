@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "surveyId": "1",
+    "respondentId": "user_123",
+    "respondentEmail": "usuario@email.com",
+    "answers": [
+      {
+        "questionId": "1",
+        "answer": "5"
+      },
+      {
+        "questionId": "2",
+        "answer": "Mejorar los tiempos de respuesta en soporte técnico"
+      },
+      {
+        "questionId": "3",
+        "answer": "Sí, definitivamente"
+      }
+    ],
+    "submittedAt": "2024-01-15T10:30:00Z",
+    "completionTime": 180
+  }
+]

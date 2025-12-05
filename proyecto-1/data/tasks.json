@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "title": "Implementar API",
+    "description": "Desarrollar JWT",
+    "status": "in_progress",
+    "priority": "high",
+    "assignedTo": "2",
+    "teamId": "1",
+    "dueDate": "2024-02-01",
+    "createdBy": "1",
+    "createdAt": "2024-01-15T10:30:00Z"
+  }
+]

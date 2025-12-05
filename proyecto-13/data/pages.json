@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "title": "Inicio",
+    "slug": "inicio",
+    "content": "\n\nBienvenidos\n\nEste es el contenido de la página principal...\n",
+    "excerpt": "Página principal del sitio web",
+    "metaTitle": "Inicio - Mi Sitio Web",
+    "metaDescription": "Bienvenido a nuestro sitio web. Descubre nuestros productos y servicios.",
+    "metaKeywords": ["inicio", "principal", "bienvenida"],
+    "status": "published",
+    "author": "admin",
+    "authorName": "Juan Admin",
+    "template": "home",
+    "parentId": null,
+    "order": 0,
+    "featuredImage": "home-banner.jpg",
+    "publishedAt": "2024-01-15T10:30:00Z",
+    "createdAt": "2024-01-10T08:00:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  }
+]

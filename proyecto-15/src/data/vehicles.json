@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "licensePlate": "ABC123",
+    "make": "Toyota",
+    "model": "Hilux",
+    "year": 2022,
+    "color": "Blanco",
+    "type": "Camioneta",
+    "vin": "1234567890ABCDEFG",
+    "currentMileage": 45000,
+    "status": "available",
+    "purchaseDate": "2022-03-15",
+    "purchasePrice": 120000000,
+    "insuranceCompany": "Seguros Bolívar",
+    "insurancePolicy": "POL-123456",
+    "insuranceExpiry": "2024-03-15",
+    "techReviewExpiry": "2024-06-30",
+    "fuelType": "Diesel",
+    "capacity": 5,
+    "assignedTo": null
+  }
+]

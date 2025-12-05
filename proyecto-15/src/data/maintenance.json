@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "vehicleId": "1",
+    "type": "Cambio de aceite",
+    "description": "Cambio de aceite motor y filtro de aceite",
+    "mileage": 45000,
+    "cost": 250000,
+    "date": "2024-01-10",
+    "nextMaintenance": 50000,
+    "serviceCenter": "Taller Central Toyota",
+    "serviceCenterAddress": "Calle 80 #45-20",
+    "technician": "Jorge Mecánico",
+    "parts": [
+      {
+        "name": "Aceite Sintético 5W30",
+        "quantity": 4,
+        "unitPrice": 45000
+      },
+      {
+        "name": "Filtro de aceite",
+        "quantity": 1,
+        "unitPrice": 25000
+      }
+    ],
+    "laborCost": 75000,
+    "invoice": "FAC-001"
+  }
+]

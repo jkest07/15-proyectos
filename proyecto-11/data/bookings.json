@@ -1,0 +1,28 @@
+[
+    {
+        "id": "1",
+        "roomId": "1",
+        "guest": {
+            "name": "Pedro Navarro",
+            "email": "pedro@email.com",
+            "phone": "3201234567",
+            "idType": "CC",
+            "idNumber": "123456789",
+            "nationality": "Colombiano"
+        },
+        "checkIn": "2024-01-20",
+        "checkOut": "2024-01-22",
+        "nights": 2,
+        "adults": 2,
+        "children": 0,
+        "totalAmount": 240000,
+        "advancePayment": 120000,
+        "status": "confirmed",
+        "specialRequests": "Cama king size, piso alto",
+        "bookingDate": "2024-01-10T15:00:00Z",
+        "checkInTime": null,
+        "checkOutTime": null,
+        "paymentMethod": "tarjeta",
+        "notes": ""
+    }
+]

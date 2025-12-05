@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1",
+    "campaignId": "1",
+    "donor": {
+      "name": "Ana Donante",
+      "email": "ana@email.com",
+      "phone": "3001234567",
+      "isAnonymous": false
+    },
+    "amount": 50000,
+    "paymentMethod": "paypal",
+    "paymentId": "PAY-123456",
+    "status": "completed",
+    "date": "2024-01-15T10:30:00Z",
+    "message": "¡Mucha suerte con la campaña! Excelente causa.",
+    "isRecurring": false,
+    "recurringFrequency": null,
+    "certificate": true
+  }
+]

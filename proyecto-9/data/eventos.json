@@ -1,0 +1,41 @@
+[
+    {
+        "id": "1",
+        "title": "Conferencia Tech 2024",
+        "description": "Conferencia anual de tecnología con expertos internacionales","organizer": "Tech Community Colombia",
+        "organizerEmail": "info@techcommunity.co",
+        "date": "2024-02-20",
+        "startTime": "09:00",
+        "endTime": "18:00",
+        "location": {
+            "venue": "Centro de Convenciones",
+            "address": "Calle 100 #15-20",
+            "city": "Bogotá",
+            "country": "Colombia"
+        },
+        "maxAttendees": 200,
+        "currentAttendees": 87,
+        "price": 50000,
+        "currency": "COP",
+        "registrationDeadline": "2024-02-15",
+        "isPublished": true,
+        "status": "open",
+        "category": "Tecnología",
+        "tags": [
+            "programación",
+            "IA",
+            "web"
+        ],
+        "agenda": [
+            {
+                "time": "09:00",
+                "activity": "Registro y bienvenida"
+            },
+            {
+                "time": "10:00",
+                "activity": "Keynote: IA en 2024",
+                "speaker": "Dr. González"
+            }
+        ]
+    }
+]
